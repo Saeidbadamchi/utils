@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: sbz-utils
+Version: 0.1.0
+Summary: My Python utility package
+Requires-Python: >=3.9
